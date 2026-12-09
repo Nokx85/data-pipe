@@ -2,6 +2,11 @@
 
 Taller de *Lenguajes de Programación* (Profesor Paul Leger). Un DSL para consultar y transformar CSV con **dos sintaxis que producen el mismo AST**:
 
+Intergrantes:
+Benjamin Bustamante
+Joaquin Carrasco
+Javier Dinamarca
+
 * **Embebida** (clases implícitas + parámetros implícitos + type class `ToExpr`):
   ```scala
   import datapipe.syntax.Dsl._
