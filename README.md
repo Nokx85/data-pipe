@@ -1,6 +1,6 @@
 # DataPipe-DSL — sobrecarga sintáctica en Scala
 
-Taller de *Lenguajes de Programación* (Prof. Paul Leger). Un DSL para consultar y transformar CSV con **dos sintaxis que producen el mismo AST**:
+Taller de *Lenguajes de Programación* (Profesor Paul Leger). Un DSL para consultar y transformar CSV con **dos sintaxis que producen el mismo AST**:
 
 * **Embebida** (clases implícitas + parámetros implícitos + type class `ToExpr`):
   ```scala
